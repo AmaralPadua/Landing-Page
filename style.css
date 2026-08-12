@@ -1,0 +1,227 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0F172A;
+    height: 150px;
+    width: 100%;
+
+}
+
+.Amaral{
+    height: 200px;
+    width: auto;
+}
+
+.tenis{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100%;
+    margin-top: 50px;
+    width: 156vh;
+    margin-left: 10%;
+    height: 500px;
+    background-color: #DEBC51;
+    border: black 3px solid;
+}
+
+.k{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.reserve{
+    margin-top: 100px;
+    margin-left: 37%;
+    width: 400px;
+    height: 80px;
+    border-radius: 90px;
+    background-color: #0F172A;
+    border: solid #DEBC51 3px;
+}
+
+.ja{
+    display: flex;
+    padding-top: 20px;
+    margin-left: 130px;
+    color: white;
+}
+
+.image{
+    margin-left: 50px;
+    margin-top: 200px;
+    width: 100vh;
+    height: 60vh;
+    background-color: #DEBC51;
+    border: solid black 3px;
+}
+
+.text01{
+    display: flex;
+    position: absolute;
+    width: 700px;
+    margin-left: 120vh;
+    top: 130vh;
+}
+
+.booton{
+    margin-top: 70px;
+    margin-left: 69%;
+    width: 400px;
+    height: 80px;
+    border-radius: 90px;
+    background-color: #0F172A;
+    border: #DEBC51 solid 3px;
+}
+
+.ja02{
+    display: flex;
+    padding-top: 25px;
+    margin-left: 152px;
+    color: white;
+    font-size: 20px;
+}
+
+.box{
+    margin-left: 53px;
+    margin-top: 300px;
+    background-color: #0F172A;
+    width: 50%;
+    height: 70px;
+}
+
+.text02{
+    margin-top: 70px;
+    margin-left: 100px;
+    width: 800px;
+}
+
+.bigbox{
+    display: flex;
+    position: absolute;
+    top: 202vh;
+    margin-left: 113vh;
+    margin-top: 200px;
+    width: 80vh;
+    height: 50vh;
+    background-color: #DEBC51;
+    border: solid black 3px;
+}
+
+.garant{
+    margin-top: 400px;
+    border-bottom: solid black 3px;
+    border-top: solid black 3px ;
+    height: 300px;
+    width: 100%;
+    background-color: #DEBC51;
+}
+
+.j{
+    color: white;
+    font-size: 40px;
+    margin-left: 360px;
+    padding-top: 12px;
+}
+
+.ga{
+    padding-top: 3%;
+    margin-left: 25%;
+    width: 1000px;
+}
+
+.forms {
+    width: 100%;
+    padding: 120px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.formulario2 {
+    width: 100%;
+    max-width: 1100px;
+    border: 1.5px solid #DEBC51;
+    border-radius: 30px;
+    padding: 70px 60px;
+    background-color: #ffffff;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.linha {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+}
+
+.linha input,
+.linha textarea {
+    width: 100%;
+    border: 1.5px solid #DEBC51;
+    background-color: transparent;
+    padding: 22px 30px;
+    font-size: 15px;
+    color: #111111;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.linha input {
+    border-radius: 50px;
+}
+
+.linha textarea {
+    border-radius: 24px;
+    resize: vertical;
+    min-height: 260px;
+}
+
+.formbotao {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.botao2 {
+    background-color: transparent;
+    border: 1.5px solid #DEBC51;
+    border-radius: 50px;
+    color: #111111;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    padding: 16px 60px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.botao2:hover {
+    background-color: #DEBC51;
+    border-color: #DEBC51;
+}
+
+.rodape{
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 30vh;
+    background-color: #0F172A;
+}
+
+.text{
+   width: 50%;
+    color: white;
+    margin-left: 25%;
+}
